@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #faf8f4;
+  --color-card: #fffefb;
+  --color-ink: #1b1c1e;
+  --color-muted: #5d6066;
+  --color-line: #e3dfd7;
+  --color-accent: #3f6284;
+  --color-tint: #e9eef3;
+}
+
+@theme inline {
+  --font-sans: var(--font-instrument);
+  --font-mono: var(--font-jetbrains);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 text-sm font-medium transition-colors;
+  }
+  .btn-dark {
+    @apply bg-ink text-paper hover:bg-accent;
+  }
+  .btn-line {
+    @apply border border-line bg-card hover:border-ink;
+  }
+  .text-link {
+    @apply inline-flex min-h-11 items-center gap-1 text-sm font-medium transition-colors hover:text-accent;
+  }
+  .field {
+    @apply mt-2 w-full rounded-md border border-line bg-card px-3 py-3 text-base;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+.rise {
+  animation: rise 0.6s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .rise {
+    animation: none;
+  }
+}
+/* Bolder color theme */
+:root {
+  --color-paper: #f3efe7;
+  --color-card: #fffefb;
+  --color-line: #d9d2c5;
+  --color-accent: #2f5f95;
+  --color-tint: #dfe8f1;
+}
+
+/* Navy areas with amber accents */
+header,
+#main > section:first-of-type,
+#dsa-revision-tracker,
+#contact {
+  --color-paper: #10243a;
+  --color-card: #18304a;
+  --color-ink: #f7f3ea;
+  --color-muted: #b4c0cd;
+  --color-line: #2d4560;
+  --color-accent: #f0b860;
+  --color-tint: #1d3956;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  color-scheme: dark;
+}
+
+/* Stretch the hero color across the full screen */
+#main > section:first-of-type {
+  box-shadow: 0 0 0 100vmax #10243a;
+  clip-path: inset(0 -100vmax);
+}
+
+#dsa-revision-tracker {
+  border-color: #10243a;
+}
+
+#skills {
+  background: #dfe8f1;
+  --color-line: #c3d1df;
+}
+
+#services {
+  background: #ebe4d6;
+}
+
+#work article {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #work article:hover {
+    transform: translateY(-3px);
+  }
+}
