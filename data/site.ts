@@ -143,7 +143,7 @@ export const experience = {
     role: "Research & Strategy Intern",
     company: "TRIIBE",
     meta: "Remote",
-    dates: "2026 – Present",
+    dates: "Feb 2026 – Dec 2026",
     summary:
       "Support a U.S.-based nonprofit funding and mentoring next-generation nonprofit founders, working directly with the CEO.",
     points: [
