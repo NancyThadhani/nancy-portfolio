@@ -12,7 +12,7 @@ export const site = {
   github: "https://github.com/NancyThadhani",
   linkedin: "https://linkedin.com/in/nancythadhani",
   // Put resume.pdf in /public, then set this to "/resume.pdf"
-  resume: "",
+  resume: "/Nancy-Thadhani-Resume.pdf",
   intro:
     "I'm a Computer Science student who enjoys building software, understanding systems and solving problems that go beyond the surface. I work across backend engineering, full-stack development and AI-powered applications, with a focus on building, testing and deploying products that actually work.",
 };
